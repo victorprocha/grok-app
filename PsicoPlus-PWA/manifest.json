@@ -1,0 +1,26 @@
+{
+  "name": "PsicoPlus",
+  "short_name": "PsicoPlus",
+  "description": "App de Psicologia e Cursos - organizado e funcional",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#4a6cf7",
+  "theme_color": "#4a6cf7",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "productivity", "medical"]
+}
